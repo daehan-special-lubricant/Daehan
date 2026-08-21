@@ -366,7 +366,7 @@ const products = [
   {
     id: 'grease-powertech-2000',
     name: 'MAHA 파워텍 2000 고속 그리스 3kg',
-    category: '윤활유',
+    category: '그리스',
     unit: '3kg',
     color: ['#0f1a45', '#2d4ba3'],
     retail: true,
@@ -405,6 +405,77 @@ const products = [
     ],
   },
   {
+    id: 'castrol-magnatec-c3-5w30-1l',
+    name: '캐스트롤 마그네틱 C3 5W-30 (1L) 100% 합성유',
+    category: '엔진오일',
+    unit: '1L',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/engine_oil/castrol1.jpg`,   // 대표 상품 사진
+    desc: '특수 정제된 마그네틱 지능형 분자가 초기 시동부터 예열 구간까지 엔진을 즉각 보호하는 100% 합성 엔진오일입니다. API SP, ACEA C3/C2 규격에 적합합니다.',
+    tags: ['100% 합성유(PAO)', 'API SP · ACEA C3/C2', '저온 시동 보호', 'GDI·CRDI 겸용'],
+    info: [
+      { label: '상품번호',   value: '11364883066' },
+      { label: '제조사',     value: '캐스트롤' },
+      { label: '브랜드',     value: '캐스트롤' },
+      { label: '모델명',     value: 'MAGNATEC C3 5W30 1L' },
+      { label: '원산지',     value: '국산' },
+      { label: 'ACEA등급',   value: 'C3, C2' },
+      { label: 'API등급',    value: 'SP' },
+      { label: '용량',       value: '1L' },
+      { label: '기유종류',   value: '100%합성유(PAO)' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/engine_oil/castrol1.jpg` },
+      { type: 'image', src: `${B}images/engine_oil/castrol2.jpg` },
+      {
+        type: 'spec',
+        name: '캐스트롤 마그네틱 C3 5W30',
+        intro: 'API SP, ACEA C3/C2 규격에 적합하며, BMW Longlife-04, Fiat 9.55535-S3, MB 229.31/229.51/229.52 승인 기준을 만족합니다. 캐스트롤 마그네틱은 특수 정제된 지능형 분자가 적용된 100% 합성 엔진오일입니다. 엔진이 멈추면 대부분의 오일은 엔진의 주요부품에서 흘러내리지만, 특수 정제된 마그네틱 지능형 분자는 흘러내리지 않고 마치 자석처럼 부품 표면에 부착되어 초기 시동부터 예열기간까지 엔진이 가장 취약한 시기에 즉각적으로 엔진을 보호합니다. 캐스트롤 마그네틱은 최신 GDI/CRDI 엔진부터 고출력 튜닝차량까지 가솔린, LPG 및 승용디젤차량에 사용 가능합니다.',
+        features: [
+          '탁월한 가속 성능 및 출력 향상',
+          '우수한 오일 소모 감소 및 점도 유지',
+          '극고온에서의 탁월한 터보차저 보호',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'power-steering-oil-08l',
+    name: '에이원케미칼 파워스티어링오일 (핸들유·유압작동유 ISO VG32) 0.8L',
+    category: '윤활유',
+    unit: '0.8L',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/engine_oil/power_steering_oil.jpg`,   // 대표 상품 사진
+    desc: '고순도 베이스 오일과 특수 첨가제로 핸들 조작을 부드럽게 하고 안정된 주행을 돕는 파워스티어링오일(유압작동유)입니다. 겨울철·저온에서도 우수한 성능을 발휘합니다.',
+    tags: ['ISO VG32', '핸들 조작감 개선', '저온 성능 우수', '고순도 정제유'],
+    info: [
+      { label: '상품번호', value: '11199238892' },
+      { label: '제조사',   value: '에이원케미칼' },
+      { label: '모델명',   value: '파워스티어링오일' },
+      { label: '원산지',   value: '국산' },
+      { label: '품명',     value: '유압작동유' },
+      { label: '종류',     value: '석유계 작동유 ISO VG 32' },
+      { label: '성분',     value: '정제유' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/engine_oil/power_steering_oil.jpg` },
+      {
+        type: 'spec',
+        name: '에이원케미칼 파워스티어링오일 0.8L',
+        intro: '에이원케미칼 파워스티어링오일 제품은 고순도 베이스 오일 및 특수 첨가제를 사용하였고, 핸들 조작을 부드럽게 하며 안정된 주행을 가능하게 만들어 줍니다. 또한 겨울철이나 저온에도 우수한 성능을 발휘합니다.',
+        uses: [
+          '주행거리 4,000km마다 점검',
+          '교환 시에는 사용 중인 오일을 완전히 제거하고 보충',
+          '보충 시 타사 제품과의 혼용 금지',
+        ],
+      },
+    ],
+  },
+  {
     id: 'lub-engine-5w30',
     name: '프리미엄 엔진오일 5W-30',
     category: '윤활유',
@@ -440,7 +511,7 @@ const products = [
   {
     id: 'lub-grease-ep2',
     name: '다목적 리튬 그리스 EP2',
-    category: '윤활유',
+    category: '그리스',
     price: 18000,
     points: 18000,
     unit: '2.5kg',
@@ -495,6 +566,16 @@ const products = [
 ];
 
 export const categories = ['전체', '윤활유', '가소제', '실리콘', '부동액', '기타'];
+
+// 상위 카테고리 → 하위 카테고리 목록. 하위 카테고리가 생기면 여기에 추가한다.
+// (product.category 값은 상위/하위 상관없이 실제 분류값을 그대로 쓴다. 예: 엔진오일 상품은 category: '엔진오일')
+export const categoryGroups = {
+  윤활유: ['엔진오일', '그리스'],
+};
+
+// 하위 카테고리 값을 넣으면 상위 카테고리 이름을 돌려준다. 상위/독립 카테고리면 undefined.
+export const getParentCategory = (cat) =>
+  Object.keys(categoryGroups).find(p => categoryGroups[p].includes(cat));
 
 export const getProduct = (id) => products.find(p => p.id === id);
 

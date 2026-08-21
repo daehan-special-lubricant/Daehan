@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { ChevronLeft, Phone, MessageSquare, Check, ExternalLink, X } from 'lucide-react';
 import PageBanner from '../components/PageBanner';
 import ProductThumb from '../components/ProductThumb';
-import { getProduct } from '../data/products';
+import { getProduct, getParentCategory } from '../data/products';
 import C from '../colors';
 
 const ProductDetail = () => {
@@ -23,7 +23,7 @@ const ProductDetail = () => {
 
   return (
     <>
-      <PageBanner title={product.name} breadcrumb={`제품 소개 › ${product.category}`} />
+      <PageBanner title={product.name} breadcrumb={[`제품 소개`, getParentCategory(product.category), product.category].filter(Boolean).join(' › ')} />
 
       <section style={{ padding: '70px 40px 110px', background: C.white }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
