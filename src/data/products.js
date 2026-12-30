@@ -366,12 +366,12 @@ const products = [
   {
     id: 'grease-powertech-2000',
     name: 'MAHA 파워텍 2000 고속 그리스 3kg',
-    category: '윤활유',
+    category: '그리스',
     unit: '3kg',
     color: ['#0f1a45', '#2d4ba3'],
     retail: true,
     storeUrl: '',
-    image: `${B}images/maha/maha.jpg`,   // 대표 상품 사진
+    image: `${B}images/Grease/maha.jpg`,   // 대표 상품 사진
     desc: '고도로 정제된 기유에 리튬 콤플렉스 증주제를 사용한 만능형 고속 그리스입니다. 내수성·기계적 안정성이 우수하고, 충격하중 등 가혹한 조건에서도 뛰어난 윤활 성능을 발휘합니다.',
     tags: ['리튬 콤플렉스', '고속·만능형', '우수한 내수성', '고온·고하중'],
     info: [
@@ -381,7 +381,7 @@ const products = [
       { label: '원산지',   value: '국산' },
     ],
     detailBlocks: [
-      { type: 'image', src: `${B}images/maha/maha.jpg` },
+      { type: 'image', src: `${B}images/Grease/maha.jpg` },
       {
         type: 'spec',
         name: 'POWERTECH 2000',
@@ -401,7 +401,302 @@ const products = [
           '휠베어링, 평베어링, 볼베어링, 니들베어링 등 각종 베어링 및 조인트 부위',
         ],
       },
-      { type: 'image', src: `${B}images/maha/maha2.jpg`, caption: '대표 성상' },
+      { type: 'image', src: `${B}images/Grease/maha2.jpg`, caption: '대표 성상' },
+    ],
+  },
+  {
+    id: 'kixx-grease-2-05kg',
+    name: 'GS칼텍스 Kixx 그리스 2 (골든펄2·주도2번) 0.5kg',
+    category: '그리스',
+    unit: '0.5kg',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/Grease/kixx.jpg`,   // 대표 상품 사진
+    desc: 'KS M2130 구름 베어링용 그리스 3종 2호 규격의 고성능 다목적 그리스입니다. 자동차 휠베어링·볼조인트부터 건설중장비, 산업용 베어링까지 폭넓게 사용됩니다.',
+    tags: ['KS M2130 인증', '자동차·산업기계용', '우수한 내수성·산화안정성', '다목적 구리스'],
+    info: [
+      { label: '상품번호', value: '11253334249' },
+      { label: '제조사',   value: 'GS칼텍스' },
+      { label: '브랜드',   value: '킥스' },
+      { label: '모델명',   value: 'KIXX GS칼텍스 킥스 골든펄 그리스 Kixx Grease 2 0.5kg 구름 베어링용 구리스 윤활유 다목적' },
+      { label: '원산지',   value: '국산' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/Grease/kixx-detail.jpg` },
+      {
+        type: 'spec',
+        name: 'Kixx Grease 2',
+        weight: '0.5kg',
+        intro: 'Kixx Grease는 KS M2130 구름 베어링용 그리스 3종 2호 규격의 고성능 자동차 및 산업용 그리스입니다. 높은 극압성을 요구하지 않는 자동차 부품 및 산업용 장비에 추천하며, 특히 점착성과 수세내수성, 산화안정성에 최적화된 성능을 발휘합니다.',
+        uses: [
+          '높은 극압성을 요구하지 않는 산업용 장비',
+          '건설, 광산에서 사용되는 중장비',
+          '휠베어링, 볼조인트 연결부위 등 대부분의 자동차 부품',
+          '플레인 베어링, 볼베어링, 롤러베어링 등 모든 산업용 베어링',
+        ],
+      },
+      {
+        type: 'spec',
+        name: '인증 정보 및 안전 고지',
+        intro: '산업안전보건법에 의한 유해위험성분류(GHS)에 해당되지 않는 제품으로 경고표시를 부착하지 않습니다. 기타 자세한 사항은 물질안전보건자료(MSDS)를 참고 바랍니다.',
+        features: [
+          'KSM 2130 인증번호 제5765호',
+          '명칭 : 구름 베어링용 그리스',
+          '사용용도 : 건설중장비 / 대형트럭 / 산업기계용',
+          '종류 : 3종 2호',
+          '무게 : 0.5kg',
+          '제조자명 : GS칼텍스(주)',
+          '인증기관명 : 한국표준협회',
+          '홈페이지 : http://kixxlube.gscaltex.com',
+          '위험물안전관리법 : 제4류 제4석유류 / 위험등급3 / 화기엄금',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'grease-maha-ep2',
+    name: '감로 마하 MAHA EP2 다목적 극압 그리스 3종2호 리튬그리스 (자동차/산업기계용 베어링용 대형트럭용 중장비 굴삭기 트렉터 지게차)',
+    category: '그리스',
+    unit: 'P/L',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/Grease/maha-ep2.jpg`,   // 대표 상품 사진
+    desc: '고급정제유를 기유로 한 리튬그리스로 산화안정성·내마모성·방청성이 우수한 3종2호 극압 그리스입니다. 충격하중이 작용하는 가혹한 조건의 윤활개소에 주로 사용됩니다.',
+    tags: ['리튬그리스 3종2호', '극압·내하중', '내수성·방청성', '산업기계·중장비용'],
+    info: [
+      { label: '상품번호', value: '11913134428' },
+      { label: '제조사',   value: '(주)감로파인케미칼' },
+      { label: '브랜드',   value: 'GAMRO FINE CHEMICAL' },
+      { label: '원산지',   value: '국산' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/Grease/maha-ep2.jpg` },
+      {
+        type: 'spec',
+        name: 'MAHA GREASE EP2',
+        intro: 'MAHA EP 그리스는 고급정제유를 기유로 한 리튬그리스로 산화안정성, 내마모성, 방청성이 우수하며, 중하중의 극압 그리스로서 충격하중이 작용하는 가혹한 조건의 윤활개소에 주로 사용되는 그리스입니다.',
+        features: [
+          '내하중 능력이 뛰어나 충격하중이 작용하는 개소에서도 윤활막이 파괴되지 않는다.',
+          '내수성 및 방청성이 뛰어나다.',
+          '기계적 안정성이 우수하여 쉽게 연화하지 않는다.',
+        ],
+        uses: [
+          '산업 기계용',
+          '건설용 중장비',
+          '고부하의 버스, 트럭, 트레일러',
+          '각종 베어링',
+        ],
+      },
+      { type: 'image', src: `${B}images/Grease/maha-ep2-detail.jpg`, caption: '대표 성상' },
+    ],
+  },
+  {
+    id: 'grease-powertech-2000-15kg',
+    name: '감로 마하 파워텍2000 빨간그리스 적그리스 고온 고열 고하중그리스',
+    category: '그리스',
+    unit: '15kg',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/Grease/powertech_2000.jpg`,   // 대표 상품 사진
+    desc: '리튬 콤플렉스 증주제를 사용한 만능형 고속 그리스입니다. 산화방지제·부식방지제·내마모제·극압첨가제를 배합해 고온·고열·고하중 조건에서도 뛰어난 윤활 성능을 발휘합니다.',
+    tags: ['고온·고하중용', '리튬 콤플렉스', '내수성·산화안정성', '만능형 고속그리스'],
+    info: [
+      { label: '상품번호', value: '11317616802' },
+      { label: '제조사',   value: '감로' },
+      { label: '브랜드',   value: '감로파인케미칼' },
+      { label: '원산지',   value: '국산' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/Grease/powertech_2000.jpg` },
+      {
+        type: 'spec',
+        name: 'POWERTECH 2000',
+        weight: '15kg',
+        intro: 'POWERTECH 2000 그리스는 새로운 개념의 만능형 고속 그리스로서 고도로 정제된 기유에 리튬 콤플렉스 증주제를 사용하고 엄선된 산화방지제, 부식방지제, 내마모제, 극압첨가제를 배합한 고성능 그리스로 물에 대한 저항성, 기계적 안정성이 우수하며 충격하중을 받는 가혹한 조건에도 윤활 성능을 발휘하는 최고급 만능형의 고속형그리스입니다.',
+        features: [
+          { title: '우수한 기계적 안정성', desc: '기계적 안정성이 우수하여 기계적 하중이 계속적으로 반복하여도 이에 대한 저항력이 크기 때문에 주도연화가 적어 그리스가 연화되어 베어링 밖으로 흘러 나오는 현상이 없습니다.' },
+          { title: '우수한 산화안정성', desc: '고도의 정제된 기유를 사용하였기 때문에 우수한 산화안정성을 가지고 있으며 따라서 장기보관 하거나 고온에서 계속 사용하여도 강화되거나 퇴적물을 생성하지 않습니다.' },
+          { title: '우수한 내수성', desc: '내수성이 우수하여 수분의 분무 및 침적에 의한 수세에 충분히 견딜 수 있습니다.' },
+          { title: '우수한 부식방지력', desc: '금속에 대하여 강력한 친화력을 가지고 있으며 주유된 그리스에 수분이 혼입되더라도 장기간 동안 베어링 표면의 부식을 방지할 수 있습니다.' },
+          { title: '내하중성', desc: '내하중성이 뛰어나 베어링의 마모로 인한 손상을 방지할 수 있습니다.' },
+        ],
+        uses: [
+          '자동차, 트럭 등의 건설장비',
+          '제철·제강 설비, 광산 기계 등의 중장비',
+          '일반 산업용 기계 및 장비',
+          '휠베어링, 평베어링, 볼베어링, 니들베어링 등의 각종 베어링 및 조인트 부위',
+        ],
+      },
+      { type: 'image', src: `${B}images/Grease/powertech_2000-detail.jpg`, caption: '대표 성상' },
+    ],
+  },
+  {
+    id: 'grease-powertech-3000-15kg',
+    name: '감로 마하 파워택3000 3종3호 고온 고하중용 빨간 구리스',
+    category: '그리스',
+    unit: '15kg',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/Grease/powertech_3000.jpg`,   // 대표 상품 사진
+    desc: '리튬 콤플렉스 증주제를 사용한 만능형 고속 그리스입니다. 산화방지제·부식방지제·내마모제·극압첨가제를 배합해 고온·고하중 조건에서도 뛰어난 윤활 성능을 발휘합니다.',
+    tags: ['고온·고하중용', '리튬 콤플렉스', '내수성·산화안정성', '만능형 고속그리스'],
+    info: [
+      { label: '상품번호', value: '11317645376' },
+      { label: '제조사',   value: '감로파인케미칼' },
+      { label: '브랜드',   value: '감로파인케미칼' },
+      { label: '원산지',   value: '국산' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/Grease/powertech_3000.jpg` },
+      { type: 'image', src: `${B}images/Grease/powertech_3000-detail.jpg` },
+      {
+        type: 'spec',
+        name: 'POWERTECH 3000',
+        weight: '15kg',
+        intro: 'POWERTECH 3000 그리스는 새로운 개념의 만능형 고속 그리스로서 고도로 정제된 기유에 리튬 콤플렉스 증주제를 사용하고 엄선된 산화방지제, 부식방지제, 내마모제, 극압첨가제를 배합한 고성능 그리스로 물에 대한 저항성, 기계적 안정성이 우수하며 충격하중을 받는 가혹한 조건에도 윤활 성능을 발휘하는 최고급 만능형의 고속형그리스입니다.',
+        features: [
+          { title: '우수한 기계적 안정성', desc: '기계적 안정성이 우수하여 기계적 하중이 계속적으로 반복하여도 이에 대한 저항력이 크기 때문에 주도연화가 적어 그리스가 연화되어 베어링 밖으로 흘러 나오는 현상이 없습니다.' },
+          { title: '우수한 산화안정성', desc: '고도의 정제된 기유를 사용하였기 때문에 우수한 산화안정성을 가지고 있으며 따라서 장기보관 하거나 고온에서 계속 사용하여도 강화되거나 퇴적물을 생성하지 않습니다.' },
+          { title: '우수한 내수성', desc: '내수성이 우수하여 수분의 분무 및 침적에 의한 수세에 충분히 견딜 수 있습니다.' },
+          { title: '우수한 부식방지력', desc: '금속에 대하여 강력한 친화력을 가지고 있으며 주유된 그리스에 수분이 혼입되더라도 장기간 동안 베어링 표면의 부식을 방지할 수 있습니다.' },
+          { title: '내하중성', desc: '내하중성이 뛰어나 베어링의 마모로 인한 손상을 방지할 수 있습니다.' },
+        ],
+        uses: [
+          '자동차, 트럭 등의 건설장비',
+          '제철·제강 설비, 광산 기계 등의 중장비',
+          '일반 산업용 기계 및 장비',
+          '휠베어링, 평베어링, 볼베어링, 니들베어링 등의 각종 베어링 및 조인트 부위',
+        ],
+      },
+      { type: 'image', src: `${B}images/Grease/powertech_2000-detail.jpg`, caption: '대표 성상' },
+    ],
+  },
+  {
+    id: 'castrol-magnatec-c3-5w30-1l',
+    name: '캐스트롤 마그네틱 C3 5W-30 (1L) 100% 합성유',
+    category: '엔진오일',
+    unit: '1L',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/engine_oil/castrol1.jpg`,   // 대표 상품 사진
+    desc: '특수 정제된 마그네틱 지능형 분자가 초기 시동부터 예열 구간까지 엔진을 즉각 보호하는 100% 합성 엔진오일입니다. API SP, ACEA C3/C2 규격에 적합합니다.',
+    tags: ['100% 합성유(PAO)', 'API SP · ACEA C3/C2', '저온 시동 보호', 'GDI·CRDI 겸용'],
+    info: [
+      { label: '상품번호',   value: '11364883066' },
+      { label: '제조사',     value: '캐스트롤' },
+      { label: '브랜드',     value: '캐스트롤' },
+      { label: '모델명',     value: 'MAGNATEC C3 5W30 1L' },
+      { label: '원산지',     value: '국산' },
+      { label: 'ACEA등급',   value: 'C3, C2' },
+      { label: 'API등급',    value: 'SP' },
+      { label: '용량',       value: '1L' },
+      { label: '기유종류',   value: '100%합성유(PAO)' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/engine_oil/castrol1.jpg` },
+      { type: 'image', src: `${B}images/engine_oil/castrol2.jpg` },
+      {
+        type: 'spec',
+        name: '캐스트롤 마그네틱 C3 5W30',
+        intro: 'API SP, ACEA C3/C2 규격에 적합하며, BMW Longlife-04, Fiat 9.55535-S3, MB 229.31/229.51/229.52 승인 기준을 만족합니다. 캐스트롤 마그네틱은 특수 정제된 지능형 분자가 적용된 100% 합성 엔진오일입니다. 엔진이 멈추면 대부분의 오일은 엔진의 주요부품에서 흘러내리지만, 특수 정제된 마그네틱 지능형 분자는 흘러내리지 않고 마치 자석처럼 부품 표면에 부착되어 초기 시동부터 예열기간까지 엔진이 가장 취약한 시기에 즉각적으로 엔진을 보호합니다. 캐스트롤 마그네틱은 최신 GDI/CRDI 엔진부터 고출력 튜닝차량까지 가솔린, LPG 및 승용디젤차량에 사용 가능합니다.',
+        features: [
+          '탁월한 가속 성능 및 출력 향상',
+          '우수한 오일 소모 감소 및 점도 유지',
+          '극고온에서의 탁월한 터보차저 보호',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'power-steering-oil-08l',
+    name: '에이원케미칼 파워스티어링오일 (핸들유·유압작동유 ISO VG32) 0.8L',
+    category: '윤활유',
+    unit: '0.8L',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/engine_oil/power_steering_oil.jpg`,   // 대표 상품 사진
+    desc: '고순도 베이스 오일과 특수 첨가제로 핸들 조작을 부드럽게 하고 안정된 주행을 돕는 파워스티어링오일(유압작동유)입니다. 겨울철·저온에서도 우수한 성능을 발휘합니다.',
+    tags: ['ISO VG32', '핸들 조작감 개선', '저온 성능 우수', '고순도 정제유'],
+    info: [
+      { label: '상품번호', value: '11199238892' },
+      { label: '제조사',   value: '에이원케미칼' },
+      { label: '모델명',   value: '파워스티어링오일' },
+      { label: '원산지',   value: '국산' },
+      { label: '품명',     value: '유압작동유' },
+      { label: '종류',     value: '석유계 작동유 ISO VG 32' },
+      { label: '성분',     value: '정제유' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/engine_oil/power_steering_oil.jpg` },
+      {
+        type: 'spec',
+        name: '에이원케미칼 파워스티어링오일 0.8L',
+        intro: '에이원케미칼 파워스티어링오일 제품은 고순도 베이스 오일 및 특수 첨가제를 사용하였고, 핸들 조작을 부드럽게 하며 안정된 주행을 가능하게 만들어 줍니다. 또한 겨울철이나 저온에도 우수한 성능을 발휘합니다.',
+        uses: [
+          '주행거리 4,000km마다 점검',
+          '교환 시에는 사용 중인 오일을 완전히 제거하고 보충',
+          '보충 시 타사 제품과의 혼용 금지',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'a1-premium-lubricant-spray-360ml',
+    name: '프리미엄윤활방청제 냄새없는 녹방지제 스틸노즐 360ml (윤활 방청 세정 침투 제습 부식방지)',
+    category: '윤활유',
+    unit: '360ml',
+    color: ['#0f1a45', '#2d4ba3'],
+    retail: true,
+    storeUrl: '',
+    image: `${B}images/lube-spray/premium-lubricant-spray.jpg`,   // 대표 상품 사진
+    desc: '냄새 없는 베이스 오일을 사용한 다목적 윤활방청제입니다. 금속 표면의 녹·부식을 방지하고, 기계·공구류의 윤활과 세정, 전기계통 제습까지 한 번에 해결합니다.',
+    tags: ['냄새없는 베이스오일', '녹제거·부식방지', '스틸노즐', '윤활·세정·침투·제습'],
+    info: [
+      { label: '상품번호', value: '11296194659' },
+      { label: '제조사',   value: '에이원케미칼' },
+      { label: '원산지',   value: '국산' },
+    ],
+    detailBlocks: [
+      { type: 'image', src: `${B}images/lube-spray/premium-lubricant-spray.jpg` },
+      { type: 'image', src: `${B}images/lube-spray/premium-lubricant-spray-detail.jpg` },
+      {
+        type: 'spec',
+        name: '프리미엄 윤활방청제',
+        intro: '사용방법 — 충분히 흔든 후 원하는 부위에 분사하십시오.',
+        features: [
+          '녹과 부식으로부터 모든 금속을 보호하여 수명을 연장',
+          '기계 및 설비의 작동을 원활하게 하고 잡음 제거',
+          '전기, 전자 설비의 습기 제거',
+          '아스팔트, 그리스, 검 및 스티커 잔유물 등의 오물 제거',
+          '볼트, 너트 등의 풀림을 쉽게 함',
+        ],
+        uses: [
+          '기계 및 공구류 윤활 및 녹방지',
+          '볼트, 너트 등 기계부품의 윤활 및 녹방지·응착해소',
+          '전기계통의 습기제거',
+          '금형세정 및 녹방지',
+          '체인, 케이블, 와이어, 리프트, 베어링 등 작동부위의 윤활',
+        ],
+        cautions: [
+          '어린이보호포장이 적용되지 아니한 제품으로 어린이의 손이 닿지 않는 곳에 보관',
+          '자동차 실내에서는 사용하지 마시오',
+          '밀폐된 공간에서 사용 시 환기를 충분히 하시오',
+          '장갑, 마스크 등 적절한 보호구를 착용하시오',
+          '사용 전 표기사항을 확인하고, 표시된 용도·사용방법·사용대상 외에는 사용하지 마시오',
+          '용기를 임시로 바꿔 사용하지 마시오',
+          '제품의 용기를 억지로 분리하거나 강한 충격을 가하지 마시오',
+          '화기를 가까이 하지 마시오 (화재 가능성 주의)',
+          '직사광선을 피해 서늘한 곳에 보관 (직사광선·열기 노출 시 폭발 위험)',
+          '주변에 불꽃 발생 여부를 확인하고, 일정량 분사 후 가스가 흩어지는 시간을 기다렸다가 다시 사용',
+          '피부가 민감하거나 손상된 사람은 제품과 장기간 접촉하지 않도록 주의',
+        ],
+      },
     ],
   },
   {
@@ -440,7 +735,7 @@ const products = [
   {
     id: 'lub-grease-ep2',
     name: '다목적 리튬 그리스 EP2',
-    category: '윤활유',
+    category: '그리스',
     price: 18000,
     points: 18000,
     unit: '2.5kg',
@@ -494,7 +789,17 @@ const products = [
   },
 ];
 
-export const categories = ['전체', '윤활유', '가소제', '실리콘', '부동액', '기타'];
+export const categories = ['전체', '윤활유', '그리스', '가소제', '실리콘', '부동액', '기타'];
+
+// 상위 카테고리 → 하위 카테고리 목록. 하위 카테고리가 생기면 여기에 추가한다.
+// (product.category 값은 상위/하위 상관없이 실제 분류값을 그대로 쓴다. 예: 엔진오일 상품은 category: '엔진오일')
+export const categoryGroups = {
+  윤활유: ['엔진오일'],
+};
+
+// 하위 카테고리 값을 넣으면 상위 카테고리 이름을 돌려준다. 상위/독립 카테고리면 undefined.
+export const getParentCategory = (cat) =>
+  Object.keys(categoryGroups).find(p => categoryGroups[p].includes(cat));
 
 export const getProduct = (id) => products.find(p => p.id === id);
 
